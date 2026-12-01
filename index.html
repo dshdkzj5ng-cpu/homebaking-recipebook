@@ -35,9 +35,9 @@ footer{text-align:center;padding:30px 15px;border-top:1px solid var(--line);colo
 <div class="modal" id="modal"><div class="modal-panel"><img id="mimg" src="" alt=""><div class="modal-content"><div class="modal-top"><span class="tag" id="mtag"></span><button class="close" id="close" aria-label="닫기">×</button></div><h2 id="mtitle"></h2><p id="mdesc"></p><div class="recipe-cols"><div><h3>Ingredients</h3><ul id="ming"></ul></div><div><h3>How to Make</h3><ol id="msteps"></ol></div></div></div></div></div>
 <script>
 const recipes=[
-{id:1,name:"초코칩 쿠키",category:"쿠키",desc:"겉은 바삭하고 속은 촉촉한 클래식 쿠키.",time:"약 35분",image:"https://images.unsplash.com/photo-1499631602210-5c2c4c9a9a0f?auto=format&fit=crop&w=900&q=85",
+{id:1,name:"초코칩 쿠키",category:"쿠키",desc:"겉은 바삭하고 속은 촉촉한 클래식 쿠키.",time:"약 35분",image:"https://images.unsplash.com/photo-1499631602210-5c2c4c9a9a0f?auto=format&fit=crop&w=900&q=85"},
 {id:2,name:"딸기 생크림 케이크",category:"케이크",desc:"부드러운 시트와 생크림, 상큼한 딸기의 조합.",time:"약 90분",image:"https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80",ingredients:["케이크 시트 1개","생크림 300ml","딸기 적당량","설탕 25g"],steps:["케이크 시트를 준비하고 층으로 나눕니다.","생크림에 설탕을 넣어 부드럽게 휘핑합니다.","시트에 크림과 딸기를 올려 층층이 쌓습니다.","겉면을 크림으로 정리하고 딸기로 장식합니다."]},
-{id:3,name:"소금빵",category:"빵",desc:"고소한 버터 풍미와 짭짤한 소금의 매력.",time:"약 3시간",image:"https://images.unsplash.com/photo-1620921568790-6d2f4a?auto=format&fit=crop&w=900&q=85",
+{id:3,name:"소금빵",category:"빵",desc:"고소한 버터 풍미와 짭짤한 소금의 매력.",time:"약 3시간",image:"https://images.unsplash.com/photo-1620921568790-6d2f4a?auto=format&fit=crop&w=900&q=85"},
 {id:4,name:"레몬 파운드케이크",category:"케이크",desc:"레몬 향이 산뜻하게 어우러지는 티타임 디저트.",time:"약 70분",image:"https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=900&q=80"},
 {id:5,name:"마들렌",category:"디저트",desc:"작고 폭신한 조개 모양의 프랑스 구움과자.",time:"약 45분",image:"https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=900&q=80"},
 {id:6,name:"브라우니",category:"디저트",desc:"진한 초콜릿 맛과 쫀득한 식감의 디저트.",time:"약 50분",image:"https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80"},
